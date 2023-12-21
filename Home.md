@@ -4,3 +4,8 @@
 ```
 $npm init @eslint/config
 ```
+
+Run
+```
+$npx eslint .
+```
