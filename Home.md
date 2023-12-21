@@ -9,3 +9,8 @@ Run
 ```
 $npx eslint .
 ```
+
+Fix
+```
+$npx eslint . --fix
+```
